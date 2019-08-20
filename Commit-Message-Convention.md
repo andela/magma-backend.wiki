@@ -9,7 +9,7 @@
 
 ```
 
-Any line cannot be longer than a 100 characters, meaning be concise.
+Any line cannot be longer than 100 characters, meaning be concise.
 
 **Subject line** ```<type>``` should be:
 
